@@ -524,10 +524,3 @@ Keep Node.js on an unprivileged loopback port (for example, `127.0.0.1:3000`) an
 
 Azure PowerShell · Blob Storage · Key Vault concepts · Linux administration · Node.js/Express · SAS permissions · Azure networking · DNS configuration · Troubleshooting
 
-### Next Steps
-
-1. Rotate any exposed storage account keys and update dependent secrets.
-2. Replace shared keys with managed identity and user delegation SAS.
-3. Add user authentication and authorization before issuing links.
-4. Deploy HTTPS, restrict ingress, and add file scanning and retention controls.
-5. Remove unused VM and storage resources to control Azure costs.
