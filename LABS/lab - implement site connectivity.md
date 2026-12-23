@@ -73,7 +73,7 @@ Before configuring peering, test communication between the VMs.
 
 **Observed result:** The test failed before connectivity was configured. The VNets were not yet peered, so there was no default private route between them.
 
-> A failed TCP test can also be caused by NSG rules, the guest firewall, or a service not listening on the destination port. Peering is necessary here but does not automatically permit every connection.
+
 
 ---
 
@@ -239,7 +239,6 @@ The NVA can inspect traffic, enforce access policies, and log connections. This 
 
 For VMs in both networks to resolve the private zone, ensure it has **virtual network links** to `CoreServicesVnet` and `ManufacturingVnet` (assuming the VMs use Azure-provided DNS).
 
-> **Key distinction:** VNet peering does not automatically share Private DNS zone resolution. Virtual network links are configured separately. If custom DNS servers are in use, configure appropriate forwarding instead.
 
 ### Test Name Resolution
 
